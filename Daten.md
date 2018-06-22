@@ -27,3 +27,47 @@ Jeder Spaziergang besteht aus einigen Metadaten und den einzelnen Stationen:
 * **entry:** die Id der ersten station
 * **courseline:** Ein Array von Geokoordinaten, das den Kursverlauf beschreibt. 
 * **stations:** Liste der Stationen
+
+## Station
+Die Liste der Stationen ist eine lose Sammlung der Stationen das Datenspziergangs. Die Reihenfolge der Stationen bestimmt nicht die Sortierung der Stationen in der Stationsliste sondern wird über die "next" und "prev" Parameter gesteuert.
+
+* **id:** eine Nummer zum identifizieren einer Station innerhalb eines zur Verfügung stehenden Spaziergangs
+* **name:** der Name der angezeigt wird, während sich die Teilnemher an dieser Station befinden
+* **description:** eine kurze Einführung um was es bei dieser Station geht. Der Text wird z.B. auf dem Weg zu dieser Station angezeigt
+* **position:** Geolokalisierung der Station
+* **next:** gibt die id der nächsten Station an, ist dieses Feld nicht gesetzt, ist diese Station die letzte des kompletten Spaziergangs
+* **subjects:** alle Themen und Stories die an dieser Station behandelt werden
+* **line:**
+
+```
+"id": 1,
+"name": "Görlitzer Bahnhof",
+"description": "Das Restaurant Morgenland ist der Startpunkt unseres Spaziergangs. Gleich gegenüber liegt der Görlitzer Bahnhof, wo die beiden U-Bahn-Linien U1 und U3 sowie die Buslinie M29 aufeinander treffen und somit wichtige Teile der Hauptstadt miteinander verbinden. Aber gilt das auch für Rollstuhlfahrer*innen und andere Menschen, die auf einen barrierefreien Zugang zu öffentlichen Verkehrsmitteln und Orte angewiesen sind?",
+"position": {
+   "lat": 52.49896,
+   "lon": 13.425756
+},
+"next": 2,
+"subjects": [..]
+```
+
+## Subjects
+Ein Subject oder Thema ist eine Sammlung von Screens zu einem Thema, das an einer Station behandelt wird.
+
+* **id:** Identifikation des Themas innerhalb der aktuellen Station
+* **name:** Name des Themas
+* **description:** eine kurze Beschreibung worum es geht, wird auf der Übersichtsseite aller Themen der Station anzezeigt
+* **entry:** Nummer der ersten Seite die angezeigt wird, wenn der Teilnehmer sich das Thema/die Story näher anschauen will
+* **pages:** Auflistung der einzelnen Seiten des Themas
+
+```
+"id": 1,
+"name": "Barrierefreiheit",
+"description": "Viele der 173 U-Bahnhöfe der Berliner Verkehrsbetriebe sind inzwischen barrierefrei, sodass sie z.B. auch für Rollstuhlfahrer*innen problemlos benutzbar sind. Für die Haltestelle Görlitzer Bahnhof gilt dies leider nicht.<br/><br />Aber welche Bahnhöfe genau sind barrierefrei? Dazu gibt die Wheelmap Auskunft.",
+"entry": 7,
+"line": 1,
+"pages": [...]
+```
+
+## Page
+Ein Ansammlung von Einzelseiten die das Thema näher Beleuchten. Die Metadaten sind abhängig von den verwendeten Seitentypen und werd unter [[Komponenten]] näher erläutert
