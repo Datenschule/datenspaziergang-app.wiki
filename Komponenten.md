@@ -1,4 +1,4 @@
-## Stroy
+## Story
 
 ## iFrame
 
