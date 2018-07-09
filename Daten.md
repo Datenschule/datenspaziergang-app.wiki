@@ -2,7 +2,7 @@ Die Inhalte der Datenspaziergänge, die durch die App zur Verfügung gestellt we
 
 Die JSON Datei ist eine Sammlung von angebotenen Spaziergängen für die App. Ein Beispiel für die Strucktur befindet sich in einer [Demodatei](https://github.com/Datenschule/datenspaziergang-app/blob/master/src/assets/data/courses.json)
 
-Die Datei muss content.json heißen und unter "/src/assets/data" abgelegt werden.
+Die Datei muss "course-data.json" heißen und unter "/src/assets/data" abgelegt werden.
 
 ## Spaziergang
 
