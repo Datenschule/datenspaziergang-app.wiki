@@ -37,7 +37,7 @@ Die Liste der Stationen ist eine lose Sammlung der Stationen das Datenspziergang
 * **position:** Geolokalisierung der Station
 * **next:** gibt die id der nächsten Station an, ist dieses Feld nicht gesetzt, ist diese Station die letzte des kompletten Spaziergangs
 * **subjects:** alle Themen und Stories die an dieser Station behandelt werden
-* **line:**
+* **line:** Index im `courseline` Arrays unter Spaziergang
 
 ```
 "id": 1,
@@ -48,6 +48,7 @@ Die Liste der Stationen ist eine lose Sammlung der Stationen das Datenspziergang
    "lon": 13.425756
 },
 "next": 2,
+"line": 0,
 "subjects": [..]
 ```
 
