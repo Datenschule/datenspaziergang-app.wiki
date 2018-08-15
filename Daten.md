@@ -48,6 +48,7 @@ Die Liste der Stationen ist eine lose Sammlung der Stationen das Datenspziergang
    "lon": 13.425756
 },
 "next": 2,
+"line": 1,
 "subjects": [..]
 ```
 
@@ -65,7 +66,6 @@ Ein Subject oder Thema ist eine Sammlung von Screens zu einem Thema, das an eine
 "name": "Barrierefreiheit",
 "description": "Viele der 173 U-Bahnhöfe der Berliner Verkehrsbetriebe sind inzwischen barrierefrei, sodass sie z.B. auch für Rollstuhlfahrer*innen problemlos benutzbar sind. Für die Haltestelle Görlitzer Bahnhof gilt dies leider nicht.<br/><br />Aber welche Bahnhöfe genau sind barrierefrei? Dazu gibt die Wheelmap Auskunft.",
 "entry": 7,
-"line": 1,
 "pages": [...]
 ```
 
