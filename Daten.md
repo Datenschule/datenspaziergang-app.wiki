@@ -11,6 +11,7 @@ Jeder Spaziergang besteht aus einigen Metadaten und den einzelnen Stationen:
 ```
 {
     "id": 0,
+    "author": "Datenschule"
     "name": "Spaziergang Kreuzberg",
     "location": "Berlin-Kreuzberg",
     "preview_image": "/assets/images/datawalk.png",
@@ -22,6 +23,7 @@ Jeder Spaziergang besteht aus einigen Metadaten und den einzelnen Stationen:
 ```
 
 * **id:** eine Zahl zur eindeutigen Identifizierung
+* **author:** der Name des Spaziergnagerstellenden, der in der App sichtbar wird 
 * **name:** der Name des Spaziergangs, der in der App sichtbar wird
 * **description:** eine Beschreibung die auf der Übersichtsseite des Spaziergangs angezeigt wird
 * **entry:** die Id der ersten station
